@@ -1,10 +1,5 @@
-Github study 
-git 실행
+Github study reset
 
-df
+updated 5th
 
-2nd updates
-3rd updates
-
-
-4th updates
+updated 6th
